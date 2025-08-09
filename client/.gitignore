@@ -1,0 +1,8 @@
+openapi/
+app/types/api.ts
+.DS_Store
+/node_modules/
+
+# React Router
+/.react-router/
+/build/
